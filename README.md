@@ -23,4 +23,4 @@ Contributed to a team project, "Ride-Share Demand Analysis," using the Chicago T
 ---
 
 ### 📫 Let's connect
-[www.linkedin.com/in/belinda-adoko-b77171280] · [belindaadoko2002@gmail.com]
+[LinkedIn](https://linkedin.com/in/yourname) · [Kaggle](https://www.kaggle.com/belindaadoko) · [Email](mailto:your@email.com)
