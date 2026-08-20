@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Belinda! 👋
 
-<!--
-**BelindaAdoko/BelindaAdoko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I combine a life-sciences research background (MPhil in Entomology) with data analytics skills, using rigorous scientific training to turn data into clear, actionable insights.
 
-Here are some ideas to get you started:
+- 🔬 **Background:** MPhil Entomology, BSc Conservation Biology & Entomology
+- 📊 **Analytics training:** Google/Coursera Data Analytics Professional Certificate; Data Analytics Internship, Thrive Africa
+- 🛠️ **Tools:** SQL, Google BigQuery, Python, Looker Studio, Tableau, Power BI, Google Sheets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ---
+
+### 🧪 Featured Project
+
+**[Bellabeat Case Study](https://github.com/YOUR_USERNAME/bellabeat_case_study)**
+Analyzed Fitbit fitness tracker data to uncover smart device usage trends and turn them into marketing recommendations for a wellness tech company. Covers the full analysis process — data cleaning, correlation analysis, user segmentation, and visualization — using Google Sheets.
+
+---
+
+### 💼 Experience
+
+**Data Analytics Intern — Thrive Africa (Remote)**
+Contributed to a team project, "Ride-Share Demand Analysis," using the Chicago Taxi Trips dataset in Google BigQuery. Wrote and ran SQL queries to identify demand patterns by time, location, and trip characteristics.
+
+---
+
+### 📫 Let's connect
+[www.linkedin.com/in/belinda-adoko-b77171280] · [belindaadoko2002@gmail.com]
